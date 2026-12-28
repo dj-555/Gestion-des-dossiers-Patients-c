@@ -1,0 +1,10 @@
+# Compiled executables
+*.exe
+main
+
+# IDE settings
+.vscode/
+
+# Patient data and local backups
+patients*.txt
+q
